@@ -27,3 +27,32 @@ CREE 3 SWITCH
 
 <img width="872" height="502" alt="image" src="https://github.com/user-attachments/assets/53fefff9-77fe-4ef9-a4f3-c9049e566461" />
 
+Cree un PC client
+
+<img width="1182" height="611" alt="image" src="https://github.com/user-attachments/assets/590a9945-ae3d-416e-b220-5c81dc0619a5" />
+
+Toujours Génération 2
+Suivant
+Connexion Interne
+suivant
+ISO maintement ou apres
+suivant
+<img width="867" height="475" alt="image" src="https://github.com/user-attachments/assets/aef37421-c58f-4709-a691-b30e55a5d2e0" />
+
+<img width="860" height="461" alt="image" src="https://github.com/user-attachments/assets/68f0c8fb-d1fd-4a46-9ed1-9b141387de22" />
+
+<img width="862" height="402" alt="image" src="https://github.com/user-attachments/assets/d2093961-cf3d-4786-b1f6-ea4727919683" />
+
+et appliquer
+
+<img width="767" height="562" alt="image" src="https://github.com/user-attachments/assets/ca9379c9-6037-41e3-9887-fd7008c361e9" />
+
+<img width="1097" height="615" alt="image" src="https://github.com/user-attachments/assets/1f1bf0fc-28f3-40ba-acde-bb050994808d" />
+
+
+executer = sysprep= executer en tant que administrateur
+
+<img width="430" height="307" alt="image" src="https://github.com/user-attachments/assets/6cbe3072-001a-4a95-ab56-2f77fdba9be3" />
+
+
+
