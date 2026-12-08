@@ -55,4 +55,12 @@ executer = sysprep= executer en tant que administrateur
 <img width="430" height="307" alt="image" src="https://github.com/user-attachments/assets/6cbe3072-001a-4a95-ab56-2f77fdba9be3" />
 
 
+Masteur qui va nous servir de base pour deployer, SRV-DC1, SRV-D2, SRV-WDS
+L'installetion pareil comme l'aures, sans ajouter le le chemain en plus.
+
+disque dure= VDDX, Différenciation, nom, chemin, parcourir ...
+<img width="867" height="357" alt="image" src="https://github.com/user-attachments/assets/d8a026f4-c69c-4135-bc39-96b3e573795d" />
+
+
+
 
